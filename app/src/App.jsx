@@ -734,9 +734,10 @@ export default function App() {
                 <span className="tag">Coming later</span>
               </div>
               <p className="muted">
-                Tradable premium cards with distinct cartoon art, and a no-fee marketplace,
-                arrive after the free game is proven. Daily free cards always come first —
-                premium never gates the core game.
+                Premium is only an optional extra: collectible/tradable cards with distinct
+                cartoon art and a no-fee marketplace, arriving after the free game is proven.
+                Premium cards cannot be used in your Arena team — the Arena five + coach are
+                always free soulbound cards, so paying never buys battle power.
               </p>
               <button className="btn" disabled>Premium packs — deferred</button>
             </section>

@@ -61,6 +61,9 @@ only for deadlines, never entropy; rejection-sampled hash stream).
 ## Premium: deferred (documented decision)
 
 No premium packs, no marketplace, no tradable cards in this version.
+Premium, when it arrives, is an optional collectible/tradable extra only:
+premium cards cannot be used in the Arena/ghost team — the Arena five +
+coach are always free soulbound cards, so paying never buys battle power.
 Every card carries `soulbound: true, tradable: false`, and
 `TransferCard` always panics — enforced by the realm, not just hidden
 by a frontend. Rationale (blueprint §1.2/§3): GnoVM has no future
